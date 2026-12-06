@@ -1,0 +1,41 @@
+area,county,all_permits,adu_permits,detached,group,adu_per_1000
+Bay Area,Sonoma,19419,385,71,Sonoma,19.83
+Bay Area,San Mateo,24323,169,26,San Mateo,6.95
+Central Valley,San Joaquin,22301,147,70,San Joaquin,6.59
+Central Coast,Santa Cruz,4688,143,33,Santa Cruz,30.5
+Sacramento area,El Dorado,6437,108,17,El Dorado,16.78
+Bay Area,Alameda,92670,80,9,Alameda,0.86
+Bay Area,Napa,3780,74,6,Napa,19.58
+Bay Area,Contra Costa,50507,42,4,Contra Costa,0.83
+Bay Area,Santa Clara,65655,41,3,Santa Clara,0.62
+Sacramento area,Sacramento,54192,34,12,Sacramento,0.63
+Central Valley,Tulare,15314,30,1,Tulare,1.96
+Central Valley,Butte,4866,25,2,Butte,5.14
+Central Valley,Stanislaus,12971,24,7,Stanislaus,1.85
+Central Coast,Monterey,4796,23,3,Monterey,4.8
+Sierra Nevada & east,Nevada,3894,21,1,Nevada,5.39
+Bay Area,San Francisco,54484,20,3,San Francisco,0.37
+North Valley & North Coast,Shasta,10127,15,3,Shasta,1.48
+North Valley & North Coast,Mendocino,2846,7,0,Other,2.46
+Bay Area,Solano,9465,6,1,Other,0.63
+Sacramento area,Yolo,5900,4,0,Other,0.68
+Sacramento area,Yuba,1224,3,0,Other,2.45
+Sacramento area,Placer,8467,3,0,Other,0.35
+Bay Area,Marin,4381,3,2,Other,0.68
+North Valley & North Coast,Humboldt,1392,3,0,Other,2.16
+Sierra Nevada & east,Tuolumne,404,2,0,Other,4.95
+Central Valley,Kings,1210,1,0,Other,0.83
+Central Valley,Fresno,16473,1,0,Other,0.06
+Sierra Nevada & east,Calaveras,1440,1,0,Other,0.69
+Northern mountains,Lake,1,0,0,Other,0.0
+Northern mountains,Plumas,6,0,0,Other,0.0
+Northern mountains,Sierra,1,0,0,Other,0.0
+Northern mountains,Siskiyou,1,0,0,Other,0.0
+Northern mountains,Trinity,3,0,0,Other,0.0
+North Valley & North Coast,Tehama,428,0,0,Other,0.0
+North Valley & North Coast,Colusa,5,0,0,Other,0.0
+Central Valley,Merced,129,0,0,Other,0.0
+Sacramento area,Sutter,392,0,0,Other,0.0
+Sierra Nevada & east,Amador,1,0,0,Other,0.0
+Central Coast,San Benito,6,0,0,Other,0.0
+North Valley & North Coast,Glenn,7,0,0,Other,0.0
