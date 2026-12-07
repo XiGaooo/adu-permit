@@ -1,0 +1,1395 @@
+{
+  "september_2026": {
+    "labeled_dataset_rows": 73587,
+    "holdout_rows": 10693,
+    "splits": {
+      "train": {
+        "rows": 52460,
+        "adu": {
+          "No": 50271,
+          "Yes": 2181,
+          "": 8
+        },
+        "detached": {
+          "": 50283,
+          "Yes": 809,
+          "Unsure": 950,
+          "No": 418
+        },
+        "new_adu": {
+          "": 52122,
+          "Yes": 286,
+          "No": 52
+        }
+      },
+      "validation": {
+        "rows": 10434,
+        "adu": {
+          "No": 9989,
+          "Yes": 444,
+          "": 1
+        },
+        "detached": {
+          "": 9990,
+          "No": 75,
+          "Unsure": 206,
+          "Yes": 163
+        },
+        "new_adu": {
+          "": 10375,
+          "Yes": 50,
+          "No": 9
+        }
+      },
+      "holdout": {
+        "rows": 10693,
+        "adu": {
+          "No": 10234,
+          "Yes": 459
+        },
+        "detached": {
+          "": 10235,
+          "Yes": 136,
+          "Unsure": 230,
+          "No": 92
+        },
+        "new_adu": {
+          "": 10630,
+          "No": 14,
+          "Yes": 49
+        }
+      }
+    },
+    "reference": {
+      "No": 10234,
+      "Yes": 459
+    },
+    "training_source_sha256": "5b0cdb656b68debb9dab4f3afb485da1f29777a60931f8a035af0d387cfb3247",
+    "frozen_bundle_sha256": "8db44909305ae2de377a7af8d7a547bc52a3376edf2f3b057df77b071c4b7770",
+    "split_seed": 20261109,
+    "groups": 55105,
+    "confusions": {
+      "description_only_rules": {
+        "Yes": {
+          "Yes": 426,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 33,
+          "No": 10234,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "rules_with_title_no_review": {
+        "Yes": {
+          "Yes": 450,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 9,
+          "No": 10234,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "rules_with_categories_as_yes": {
+        "Yes": {
+          "Yes": 453,
+          "No": 54,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 6,
+          "No": 10180,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "title_aware_rules": {
+        "Yes": {
+          "Yes": 450,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 6,
+          "No": 9766,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 3,
+          "No": 468,
+          "Unsure": 0
+        }
+      },
+      "hybrid_ml": {
+        "Yes": {
+          "Yes": 454,
+          "No": 6,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 3,
+          "No": 9813,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 2,
+          "No": 415,
+          "Unsure": 0
+        }
+      },
+      "ml_text_only": {
+        "Yes": {
+          "Yes": 428,
+          "No": 7,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 3,
+          "No": 9481,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 28,
+          "No": 746,
+          "Unsure": 0
+        }
+      },
+      "ml_four_fields": {
+        "Yes": {
+          "Yes": 428,
+          "No": 3,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 7,
+          "No": 9705,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 24,
+          "No": 526,
+          "Unsure": 0
+        }
+      },
+      "whole_permit_rules": {
+        "Yes": {
+          "Yes": 452,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 6,
+          "No": 9766,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 1,
+          "No": 468,
+          "Unsure": 0
+        }
+      },
+      "context_rules_v1_6": {
+        "No": {
+          "No": 9766,
+          "Unsure": 0,
+          "Yes": 6
+        },
+        "Review": {
+          "No": 468,
+          "Unsure": 0,
+          "Yes": 1
+        },
+        "Yes": {
+          "No": 0,
+          "Unsure": 0,
+          "Yes": 452
+        }
+      },
+      "legacy_scope_rules_v1_5": {
+        "No": {
+          "No": 9766,
+          "Unsure": 0,
+          "Yes": 6
+        },
+        "Review": {
+          "No": 468,
+          "Unsure": 0,
+          "Yes": 1
+        },
+        "Yes": {
+          "No": 0,
+          "Unsure": 0,
+          "Yes": 452
+        }
+      }
+    },
+    "four_field_ml": {
+      "fields": [
+        "DESCRIPTION",
+        "PROJECTNAME",
+        "TYPE",
+        "SUBTYPE"
+      ],
+      "logistic_regression": {
+        "C": 3,
+        "solver": "liblinear",
+        "class_weight": "balanced"
+      },
+      "auto_yes_score_at_least": 0.7003652998139257,
+      "auto_no_score_at_most": 0.10773015706556495,
+      "validation_precision_target": 0.98,
+      "validation_maximum_automatic_no_miss_rate": 0.02
+    }
+  },
+  "august_2026_pilot": {
+    "sample_rows": 50,
+    "reference": {
+      "No": 27,
+      "Yes": 20,
+      "Unsure": 3
+    },
+    "confusions": {
+      "description_only_rules": {
+        "Yes": {
+          "Yes": 14,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 6,
+          "No": 27,
+          "Unsure": 3
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "rules_with_title_no_review": {
+        "Yes": {
+          "Yes": 15,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 5,
+          "No": 27,
+          "Unsure": 3
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "rules_with_categories_as_yes": {
+        "Yes": {
+          "Yes": 19,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 1,
+          "No": 27,
+          "Unsure": 3
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "title_aware_rules": {
+        "Yes": {
+          "Yes": 15,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 1,
+          "No": 27,
+          "Unsure": 1
+        },
+        "Review": {
+          "Yes": 4,
+          "No": 0,
+          "Unsure": 2
+        }
+      },
+      "hybrid_ml": {
+        "Yes": {
+          "Yes": 15,
+          "No": 1,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 5,
+          "No": 23,
+          "Unsure": 1
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 3,
+          "Unsure": 2
+        }
+      },
+      "ml_four_fields": {
+        "Yes": {
+          "Yes": 15,
+          "No": 2,
+          "Unsure": 1
+        },
+        "No": {
+          "Yes": 5,
+          "No": 22,
+          "Unsure": 0
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 3,
+          "Unsure": 2
+        }
+      },
+      "whole_permit_rules": {
+        "Yes": {
+          "Yes": 15,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 1,
+          "No": 27,
+          "Unsure": 1
+        },
+        "Review": {
+          "Yes": 4,
+          "No": 0,
+          "Unsure": 2
+        }
+      },
+      "context_rules_v1_6": {
+        "No": {
+          "No": 27,
+          "Unsure": 1,
+          "Yes": 1
+        },
+        "Review": {
+          "No": 0,
+          "Unsure": 2,
+          "Yes": 3
+        },
+        "Yes": {
+          "No": 0,
+          "Unsure": 0,
+          "Yes": 16
+        }
+      },
+      "legacy_scope_rules_v1_5": {
+        "No": {
+          "No": 27,
+          "Unsure": 1,
+          "Yes": 1
+        },
+        "Review": {
+          "No": 0,
+          "Unsure": 2,
+          "Yes": 4
+        },
+        "Yes": {
+          "No": 0,
+          "Unsure": 0,
+          "Yes": 15
+        }
+      }
+    },
+    "sampling": "Simple random sample without replacement within each of five disjoint strata. Review rows shuffled and assigned pilot-specific IDs.",
+    "population_by_sampling_stratum": {
+      "auto_yes": 6543,
+      "no_with_cue": 3255,
+      "other_no": 120341,
+      "review_between_cutoffs": 67,
+      "review_no_text": 6517
+    },
+    "draws_by_sampling_stratum": {
+      "auto_yes": 16,
+      "no_with_cue": 10,
+      "other_no": 19,
+      "review_between_cutoffs": 3,
+      "review_no_text": 2
+    },
+    "reference_review_file_sha256": "883ed6210af7a67a75fc4fc11aa1678d2be8754d2945a8ab6e7c29ecf5879f26"
+  },
+  "august_2026_batch": {
+    "rows": 136723,
+    "decisions": {
+      "No": 123079,
+      "Yes": 6267,
+      "Review": 7377
+    },
+    "review_reasons": {
+      "missing_text": 6517,
+      "category_only": 860
+    },
+    "types_for_automatic_yes": {
+      "Unclear": 3376,
+      "Detached": 1882,
+      "Attached": 1009
+    },
+    "rules_version": "1.3.0",
+    "whole_permit_rules": {
+      "version": "1.4.0",
+      "decisions": {
+        "No": 123079,
+        "Yes": 6301,
+        "Review": 7343
+      },
+      "review_reasons": {
+        "missing_text": 6503,
+        "category_only": 840
+      },
+      "permit_number_codes_total": 67,
+      "permit_number_format_examples": [
+        [
+          "aduxx-xxxx",
+          21
+        ],
+        [
+          "aduxxxx-xxxx",
+          18
+        ]
+      ]
+    }
+  },
+  "september_llm_diagnostic": {
+    "rows": 90,
+    "reference": {
+      "Yes": 42,
+      "No": 48
+    },
+    "sampling": "Enriched diagnostic subset of the grouped September holdout",
+    "method": "One prompt-only Codex pass on blinded description, project name, type and subtype, with obvious identifiers redacted. Calls and reasons were recorded before joining reference labels or model outputs.",
+    "counts": {
+      "llm": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 47,
+        "fn_auto_no": 2,
+        "reviewed_positive": 4,
+        "reviewed_negative": 1
+      },
+      "hybrid": {
+        "tp": 41,
+        "fp": 2,
+        "tn": 44,
+        "fn_auto_no": 1,
+        "reviewed_positive": 0,
+        "reviewed_negative": 2
+      }
+    }
+  },
+  "southern_california_2000": {
+    "permits": 500444,
+    "source_months": 12,
+    "source_archive_sha256": "fb5fb11d07c1cc37d0974a864fd2a92ac2b99ce79e9b68e5c4b7a4fb5481a5a8",
+    "baseline_rules_commit": "e439a73",
+    "source_columns_retained": 39,
+    "whole_permit_rules_version": "1.4.0",
+    "adjudication": "Assistant-generated judgments from blinded permit-text and category review",
+    "decisions": {
+      "hybrid_ml": {
+        "No": 462027,
+        "Review": 36913,
+        "Yes": 1504
+      },
+      "title_aware_rules": {
+        "No": 463597,
+        "Review": 36737,
+        "Yes": 110
+      },
+      "whole_permit_rules": {
+        "No": 463597,
+        "Review": 36737,
+        "Yes": 110
+      }
+    },
+    "spot_checks": {
+      "hybrid_ml": {
+        "Yes": {
+          "Yes": 16,
+          "No": 12,
+          "Unsure": 52
+        },
+        "No": {
+          "Yes": 0,
+          "No": 39,
+          "Unsure": 1
+        }
+      },
+      "title_aware_rules": {
+        "Yes": {
+          "Yes": 69,
+          "No": 6,
+          "Unsure": 5
+        },
+        "No": {
+          "Yes": 0,
+          "No": 32,
+          "Unsure": 8
+        }
+      }
+    },
+    "spot_check_seed": {
+      "hybrid_ml": 20261206,
+      "title_aware_rules": 20261306
+    },
+    "paired_original_random_sample": {
+      "hybrid": {
+        "Yes": {
+          "Yes": 16,
+          "No": 12,
+          "Unsure": 52
+        },
+        "No": {
+          "Yes": 0,
+          "No": 39,
+          "Unsure": 1
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "rules": {
+        "Yes": {
+          "Yes": 5,
+          "No": 0,
+          "Unsure": 1
+        },
+        "No": {
+          "Yes": 11,
+          "No": 51,
+          "Unsure": 52
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      }
+    },
+    "paired_previous_targeted_search": {
+      "hybrid": {
+        "Yes": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 8,
+          "No": 4,
+          "Unsure": 10
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      },
+      "rules": {
+        "Yes": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        },
+        "No": {
+          "Yes": 8,
+          "No": 4,
+          "Unsure": 10
+        },
+        "Review": {
+          "Yes": 0,
+          "No": 0,
+          "Unsure": 0
+        }
+      }
+    },
+    "blank_text_fields": {
+      "blank_text": 36737,
+      "permitnumber": 36737,
+      "propertyaddressfull": 36718,
+      "effectivedate": 36737,
+      "status": 36463,
+      "fees": 24622,
+      "attomid": 33873,
+      "jobvalue": 13647,
+      "shared_property_id_with_another_permit_with_text": 14825
+    },
+    "adu_permit_number_codes": 0,
+    "rowwise_label_changes": {
+      "ADU project": 0,
+      "ADU type": 0,
+      "ADU action": 0
+    }
+  },
+  "teammate_comparison": {
+    "teammate_commit": "b5a7c3326fcdca147244e26955a92de9326598df",
+    "teammate_reported_northern_california": {
+      "permits": 504606,
+      "adu_flags_after_corrections": 1415,
+      "rule_yes_sample_confirmed": 74,
+      "rule_yes_sample_total": 80,
+      "estimated_rule_recall": 0.78,
+      "reported_ml_precision": 0.68,
+      "reported_ml_recall": 0.49
+    },
+    "evaluations": {
+      "september_common_test": {
+        "rows": 5604,
+        "reference": {
+          "Yes": 227,
+          "No": 5377,
+          "Unsure": 0
+        },
+        "confusions": {
+          "current_rules": {
+            "Yes": {
+              "Yes": 223,
+              "No": 0,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 4,
+              "No": 5132,
+              "Unsure": 0
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 245,
+              "Unsure": 0
+            }
+          },
+          "jason_rules": {
+            "Yes": {
+              "Yes": 225,
+              "No": 1,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 2,
+              "No": 5376,
+              "Unsure": 0
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          }
+        }
+      },
+      "september_our_test": {
+        "rows": 10693,
+        "reference": {
+          "Yes": 459,
+          "No": 10234,
+          "Unsure": 0
+        },
+        "confusions": {
+          "current_rules": {
+            "Yes": {
+              "Yes": 452,
+              "No": 0,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 6,
+              "No": 9766,
+              "Unsure": 0
+            },
+            "Review": {
+              "Yes": 1,
+              "No": 468,
+              "Unsure": 0
+            }
+          },
+          "jason_rules": {
+            "Yes": {
+              "Yes": 457,
+              "No": 2,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 2,
+              "No": 10232,
+              "Unsure": 0
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          }
+        }
+      },
+      "august_pilot": {
+        "rows": 50,
+        "reference": {
+          "Yes": 20,
+          "No": 27,
+          "Unsure": 3
+        },
+        "confusions": {
+          "current_rules": {
+            "Yes": {
+              "Yes": 15,
+              "No": 0,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 1,
+              "No": 27,
+              "Unsure": 1
+            },
+            "Review": {
+              "Yes": 4,
+              "No": 0,
+              "Unsure": 2
+            }
+          },
+          "jason_rules": {
+            "Yes": {
+              "Yes": 17,
+              "No": 2,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 3,
+              "No": 25,
+              "Unsure": 3
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          }
+        }
+      },
+      "historical_paired_random": {
+        "rows": 120,
+        "reference": {
+          "Yes": 16,
+          "No": 51,
+          "Unsure": 53
+        },
+        "confusions": {
+          "current_rules": {
+            "Yes": {
+              "Yes": 5,
+              "No": 0,
+              "Unsure": 1
+            },
+            "No": {
+              "Yes": 11,
+              "No": 51,
+              "Unsure": 52
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          },
+          "jason_rules": {
+            "Yes": {
+              "Yes": 16,
+              "No": 4,
+              "Unsure": 35
+            },
+            "No": {
+              "Yes": 0,
+              "No": 47,
+              "Unsure": 18
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          }
+        }
+      },
+      "historical_targeted_wording": {
+        "rows": 22,
+        "reference": {
+          "Yes": 8,
+          "No": 4,
+          "Unsure": 10
+        },
+        "confusions": {
+          "current_rules": {
+            "Yes": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 8,
+              "No": 4,
+              "Unsure": 10
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          },
+          "jason_rules": {
+            "Yes": {
+              "Yes": 0,
+              "No": 3,
+              "Unsure": 0
+            },
+            "No": {
+              "Yes": 8,
+              "No": 1,
+              "Unsure": 10
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          }
+        }
+      },
+      "historical_rules_sample": {
+        "rows": 120,
+        "reference": {
+          "Yes": 69,
+          "No": 38,
+          "Unsure": 13
+        },
+        "confusions": {
+          "current_rules": {
+            "Yes": {
+              "Yes": 69,
+              "No": 6,
+              "Unsure": 5
+            },
+            "No": {
+              "Yes": 0,
+              "No": 32,
+              "Unsure": 8
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          },
+          "jason_rules": {
+            "Yes": {
+              "Yes": 69,
+              "No": 6,
+              "Unsure": 5
+            },
+            "No": {
+              "Yes": 0,
+              "No": 32,
+              "Unsure": 8
+            },
+            "Review": {
+              "Yes": 0,
+              "No": 0,
+              "Unsure": 0
+            }
+          }
+        }
+      }
+    },
+    "historical_southern_california": {
+      "permits": 500444,
+      "current_rules": {
+        "Yes": 110,
+        "No": 463597,
+        "Review": 36737
+      },
+      "jason_rules": {
+        "Yes": 1151,
+        "No": 499293
+      },
+      "paired_decisions": {
+        "Yes": {
+          "Yes": 110,
+          "No": 0
+        },
+        "No": {
+          "Yes": 1040,
+          "No": 462557
+        },
+        "Review": {
+          "Yes": 1,
+          "No": 36736
+        }
+      },
+      "jason_decisions_on_current_review": {
+        "No": 36736,
+        "Yes": 1
+      },
+      "common_jason_only_cues": [
+        [
+          "ADU in description (\"guest house\")",
+          565
+        ],
+        [
+          "ADU in description (\"guesthouse\")",
+          90
+        ],
+        [
+          "ADU in description (\"2nd dwelling\")",
+          54
+        ],
+        [
+          "ADU in subtype (\"guest quarters\")",
+          50
+        ],
+        [
+          "ADU in description (\"2nd unit\")",
+          44
+        ],
+        [
+          "ADU in type (\"guest quarters\")",
+          44
+        ],
+        [
+          "ADU in description (\"casita\")",
+          41
+        ],
+        [
+          "ADU in description (\"second unit\")",
+          40
+        ]
+      ]
+    }
+  },
+  "version_1_6": {
+    "classifier_version": "1.6.0",
+    "export_verification": {
+      "audit_records_checked": 500444,
+      "counts_reconciled": true,
+      "label_contract_passed": true,
+      "original_cells_checked": 21018648,
+      "original_columns_checked": 42,
+      "original_values_and_order_preserved": true,
+      "predictions_reproduced": true,
+      "rows_checked": 500444,
+      "source_and_output_hashes_passed": true,
+      "summary_profiles_reconciled": true
+    },
+    "historical_disagreement_review": {
+      "including_older_wording_outside_all_three_yes_lists": {
+        "approx_95pct_sampling_interval_for_clear_yes": [
+          242.6,
+          369.2
+        ],
+        "counts": {
+          "No": 278.5,
+          "Unsure": 1195.6,
+          "Yes": 305.9
+        },
+        "covered_records": 1780
+      },
+      "missed_by_current_and_flagged_by_either": {
+        "approx_95pct_sampling_interval_for_clear_yes": [
+          69.9,
+          194.2
+        ],
+        "counts": {
+          "No": 245.8,
+          "Unsure": 1110.2,
+          "Yes": 132.0
+        },
+        "covered_records": 1488
+      },
+      "reviewed_scope": {
+        "existing_yes_calls_reviewed_to_date": 153,
+        "individually_supported_permits": 217,
+        "repeated_tract_bonus_room_records": {
+          "Jason only": 44
+        },
+        "supported_current_yes_calls": 141,
+        "supported_individual_misses": 76,
+        "supported_individual_misses_by_group": {
+          "Hybrid only": 1,
+          "Jason and hybrid": 39,
+          "Jason only": 16,
+          "Older dwelling wording, no Yes calls": 20
+        },
+        "supported_individual_misses_flagged_by_either": 56,
+        "unique_permits_reviewed_this_pass": 415
+      },
+      "samples": {
+        "Current Yes, added in 1.5": {
+          "estimated_counts": {
+            "No": 0.0,
+            "Unsure": 0.0,
+            "Yes": 43.0
+          },
+          "labels": {
+            "No": 0,
+            "Unsure": 0,
+            "Yes": 43
+          },
+          "population": 43,
+          "reviewed": 43,
+          "sampling_variance_clear_yes": 0.0
+        },
+        "Current Yes, original": {
+          "estimated_counts": {
+            "No": 10.0,
+            "Unsure": 2.0,
+            "Yes": 98.0
+          },
+          "labels": {
+            "No": 10,
+            "Unsure": 2,
+            "Yes": 98
+          },
+          "population": 110,
+          "reviewed": 110,
+          "sampling_variance_clear_yes": 0.0
+        },
+        "Hybrid only": {
+          "estimated_counts": {
+            "No": 126.787,
+            "Unsure": 350.175,
+            "Yes": 6.037
+          },
+          "labels": {
+            "No": 21,
+            "Unsure": 58,
+            "Yes": 1
+          },
+          "population": 483,
+          "reviewed": 80,
+          "sampling_variance_clear_yes": 30.413906250000004
+        },
+        "Jason and hybrid": {
+          "estimated_counts": {
+            "No": 55.0,
+            "Unsure": 715.0,
+            "Yes": 110.0
+          },
+          "labels": {
+            "No": 5,
+            "Unsure": 65,
+            "Yes": 10
+          },
+          "population": 880,
+          "reviewed": 80,
+          "sampling_variance_clear_yes": 974.6835443037975
+        },
+        "Jason only": {
+          "estimated_counts": {
+            "No": 64.0,
+            "Unsure": 45.0,
+            "Yes": 16.0
+          },
+          "labels": {
+            "No": 64,
+            "Unsure": 45,
+            "Yes": 16
+          },
+          "population": 125,
+          "reviewed": 125,
+          "sampling_variance_clear_yes": 0.0
+        },
+        "Older dwelling wording, no Yes calls": {
+          "estimated_counts": {
+            "No": 22.745,
+            "Unsure": 83.4,
+            "Yes": 32.855
+          },
+          "labels": {
+            "No": 9,
+            "Unsure": 33,
+            "Yes": 13
+          },
+          "population": 139,
+          "reviewed": 55,
+          "sampling_variance_clear_yes": 39.027217630854
+        }
+      }
+    },
+    "historical_full_run": {
+      "added_yes_by_prior_review": {
+        "Unreviewed": 36,
+        "Unsure": 1,
+        "Yes": 74
+      },
+      "permits": 500444,
+      "removed_yes_by_prior_review": {
+        "No": 10
+      },
+      "transitions": {
+        "No to No": 463443,
+        "No to Yes": 111,
+        "Review to Review": 36737,
+        "Yes to No": 10,
+        "Yes to Yes": 143
+      },
+      "v1.5.0": {
+        "No": 463554,
+        "Review": 36737,
+        "Yes": 153
+      },
+      "v1.6.0": {
+        "No": 463453,
+        "Review": 36737,
+        "Yes": 254
+      }
+    },
+    "historical_rule_checks": {
+      "audited_misses": {
+        "added_yes_by_reference": {
+          "Yes": 74
+        },
+        "reference_by_prediction": {
+          "1.5.0": {
+            "No": {},
+            "Unsure": {},
+            "Yes": {
+              "No": 76
+            }
+          },
+          "1.6.0": {
+            "No": {},
+            "Unsure": {},
+            "Yes": {
+              "No": 2,
+              "Yes": 74
+            }
+          }
+        },
+        "removed_yes_by_reference": {},
+        "rows": 76
+      },
+      "paired_historical_sample": {
+        "added_yes_by_reference": {},
+        "reference_by_prediction": {
+          "1.5.0": {
+            "No": {
+              "No": 51
+            },
+            "Unsure": {
+              "No": 52,
+              "Yes": 1
+            },
+            "Yes": {
+              "Yes": 16
+            }
+          },
+          "1.6.0": {
+            "No": {
+              "No": 51
+            },
+            "Unsure": {
+              "No": 53
+            },
+            "Yes": {
+              "Yes": 16
+            }
+          }
+        },
+        "removed_yes_by_reference": {
+          "Unsure": 1
+        },
+        "rows": 120
+      },
+      "reviewed_candidates": {
+        "added_yes_by_reference": {
+          "Unsure": 1,
+          "Yes": 74
+        },
+        "reference_by_prediction": {
+          "1.5.0": {
+            "No": {
+              "No": 129
+            },
+            "Unsure": {
+              "No": 209,
+              "Review": 1
+            },
+            "Yes": {
+              "No": 76
+            }
+          },
+          "1.6.0": {
+            "No": {
+              "No": 129
+            },
+            "Unsure": {
+              "No": 208,
+              "Review": 1,
+              "Yes": 1
+            },
+            "Yes": {
+              "No": 2,
+              "Yes": 74
+            }
+          }
+        },
+        "removed_yes_by_reference": {},
+        "rows": 415
+      },
+      "reviewed_original_yes": {
+        "added_yes_by_reference": {},
+        "reference_by_prediction": {
+          "1.5.0": {
+            "No": {
+              "Yes": 10
+            },
+            "Unsure": {
+              "Yes": 2
+            },
+            "Yes": {
+              "Yes": 141
+            }
+          },
+          "1.6.0": {
+            "No": {
+              "No": 10
+            },
+            "Unsure": {
+              "Yes": 2
+            },
+            "Yes": {
+              "Yes": 141
+            }
+          }
+        },
+        "removed_yes_by_reference": {
+          "No": 10
+        },
+        "rows": 153
+      }
+    },
+    "outside_historical_benchmark": {
+      "census_2000_authorized_housing_units": {
+        "by_county": [
+          {
+            "county": "Imperial County",
+            "units": 773
+          },
+          {
+            "county": "Kern County",
+            "units": 3070
+          },
+          {
+            "county": "Los Angeles County",
+            "units": 16968
+          },
+          {
+            "county": "Orange County",
+            "units": 12520
+          },
+          {
+            "county": "Riverside County",
+            "units": 15025
+          },
+          {
+            "county": "San Bernardino County",
+            "units": 6471
+          },
+          {
+            "county": "San Diego County",
+            "units": 15592
+          },
+          {
+            "county": "San Luis Obispo County",
+            "units": 1673
+          },
+          {
+            "county": "Santa Barbara County",
+            "units": 867
+          },
+          {
+            "county": "Ventura County",
+            "units": 3960
+          }
+        ],
+        "source": "https://www2.census.gov/econ/bps/County/co2000a.txt",
+        "total": 76919
+      },
+      "comparison_scenarios": [
+        {
+          "ADU_count": 211,
+          "ADU_count_per_1000_housing_authorizations": 2.52,
+          "ADU_measure": "Net completed ADU activity",
+          "all_new_housing_units_authorized": 83771,
+          "jurisdiction": "Orange County",
+          "scaled_to_2000_housing_authorizations": 194,
+          "sources": [
+            "https://www.fullerton.edu/cdr/products/ADU_2005_to_2024_report.pdf#page=2",
+            "https://fred.stlouisfed.org/data/BPPRIV006059"
+          ],
+          "years": "2005\u20132016"
+        },
+        {
+          "ADU_count": 210,
+          "ADU_count_per_1000_housing_authorizations": 3.45,
+          "ADU_measure": "Approximately 30 authorizations per year in the city planning report",
+          "all_new_housing_units_authorized": 60845,
+          "jurisdiction": "City of Los Angeles",
+          "scaled_to_2000_housing_authorizations": 265,
+          "sources": [
+            "https://cityclerk.lacity.org/onlinedocs/2014/14-0057-S8_misc_1_05-25-2016.pdf#page=6",
+            "https://www2.census.gov/econ/bps/Place/West%20Region/"
+          ],
+          "years": "2003\u20132009"
+        },
+        {
+          "ADU_count": 591,
+          "ADU_count_per_1000_housing_authorizations": 5.22,
+          "ADU_measure": "Second-dwelling permits",
+          "all_new_housing_units_authorized": 113270,
+          "jurisdiction": "City of Los Angeles",
+          "scaled_to_2000_housing_authorizations": 401,
+          "sources": [
+            "https://cityclerk.lacity.org/onlinedocs/2014/14-0057-S8_misc_1_05-25-2016.pdf#page=6",
+            "https://www2.census.gov/econ/bps/Place/West%20Region/"
+          ],
+          "years": "2003\u20132015"
+        }
+      ],
+      "geography": "The 10 Southern California counties included in the 2000 permit cohort",
+      "limitations": "These later, pre-2017 comparisons give an order of magnitude. Year 2000 has its own permitting rules and conditions. Orange County measured completed units. The regional classifier labels permit records including work on existing units. The calculations do not estimate classifier recall or imply benchmark bounds."
+    },
+    "validation_notes": [
+      "The 76 historical misses informed the new rules. Their results measure recovery of reviewed records.",
+      "The initial historical-context update kept the August pilot at 15 of 20 ADU Yes labels and zero incorrect Yes. The final version adds the dedicated ADU fire-sprinkler revision category identified in the pilot review.",
+      "The September check informed a safeguard for property-reference lists. Both modern checks are case-level regression replays, with original reference labels intact.",
+      "The rerun counts permit records, including proposed work and permit applications. The unlabeled historical batch does not establish population precision."
+    ]
+  }
+}
