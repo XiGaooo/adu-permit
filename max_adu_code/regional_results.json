@@ -1,0 +1,2004 @@
+{
+  "cohort_source_totals": {
+    "blank_city": 1135,
+    "northern_california": 464237,
+    "scoring_rows": 500444,
+    "source_rows": 1111336,
+    "unassignable_fips": 146655
+  },
+  "reporting_exclusions": {},
+  "classification_counts": {
+    "No": 463453,
+    "Review": 36737,
+    "Yes": 254
+  },
+  "review_adjusted": {
+    "total_permits": 500444,
+    "automatic_yes": 254,
+    "corrected_yes": 261,
+    "automatic_review": 36737,
+    "corrected_review": 36737,
+    "corrected_yes_pct": 0.052154,
+    "adjudicated_permits": 485,
+    "adjudicated_yes": 234,
+    "no_to_yes": 7,
+    "yes_to_no": 0,
+    "review_to_yes": 0,
+    "review_to_no": 0,
+    "detached": {
+      "Unsure": 174,
+      "No": 16,
+      "Yes": 71
+    }
+  },
+  "spot_check": {
+    "seed": 20261211,
+    "adu_related": {
+      "Yes": {
+        "Yes": 79,
+        "No": 0,
+        "Unsure": 1
+      },
+      "No": {
+        "Yes": 0,
+        "No": 35,
+        "Unsure": 5
+      }
+    },
+    "detached": {
+      "Yes": {
+        "Yes": 3,
+        "No": 0,
+        "Unsure": 1
+      },
+      "No": {
+        "Yes": 0,
+        "No": 3,
+        "Unsure": 0
+      },
+      "Unsure": {
+        "Yes": 32,
+        "No": 4,
+        "Unsure": 36
+      }
+    }
+  },
+  "monthly": [
+    {
+      "month": "2000-01",
+      "total_permits": 76827,
+      "automatic_yes": 33,
+      "corrected_yes": 33,
+      "automatic_review": 2857,
+      "corrected_review": 2857,
+      "corrected_yes_pct": 0.042954
+    },
+    {
+      "month": "2000-02",
+      "total_permits": 35593,
+      "automatic_yes": 17,
+      "corrected_yes": 18,
+      "automatic_review": 2948,
+      "corrected_review": 2948,
+      "corrected_yes_pct": 0.050572
+    },
+    {
+      "month": "2000-03",
+      "total_permits": 39680,
+      "automatic_yes": 31,
+      "corrected_yes": 31,
+      "automatic_review": 2782,
+      "corrected_review": 2782,
+      "corrected_yes_pct": 0.078125
+    },
+    {
+      "month": "2000-04",
+      "total_permits": 38086,
+      "automatic_yes": 24,
+      "corrected_yes": 24,
+      "automatic_review": 2684,
+      "corrected_review": 2684,
+      "corrected_yes_pct": 0.063015
+    },
+    {
+      "month": "2000-05",
+      "total_permits": 40335,
+      "automatic_yes": 14,
+      "corrected_yes": 14,
+      "automatic_review": 2885,
+      "corrected_review": 2885,
+      "corrected_yes_pct": 0.034709
+    },
+    {
+      "month": "2000-06",
+      "total_permits": 39515,
+      "automatic_yes": 16,
+      "corrected_yes": 19,
+      "automatic_review": 2887,
+      "corrected_review": 2887,
+      "corrected_yes_pct": 0.048083
+    },
+    {
+      "month": "2000-07",
+      "total_permits": 36979,
+      "automatic_yes": 23,
+      "corrected_yes": 24,
+      "automatic_review": 3289,
+      "corrected_review": 3289,
+      "corrected_yes_pct": 0.064902
+    },
+    {
+      "month": "2000-08",
+      "total_permits": 42648,
+      "automatic_yes": 21,
+      "corrected_yes": 22,
+      "automatic_review": 3251,
+      "corrected_review": 3251,
+      "corrected_yes_pct": 0.051585
+    },
+    {
+      "month": "2000-09",
+      "total_permits": 37929,
+      "automatic_yes": 13,
+      "corrected_yes": 13,
+      "automatic_review": 3290,
+      "corrected_review": 3290,
+      "corrected_yes_pct": 0.034275
+    },
+    {
+      "month": "2000-10",
+      "total_permits": 39967,
+      "automatic_yes": 19,
+      "corrected_yes": 19,
+      "automatic_review": 3724,
+      "corrected_review": 3724,
+      "corrected_yes_pct": 0.047539
+    },
+    {
+      "month": "2000-11",
+      "total_permits": 36403,
+      "automatic_yes": 20,
+      "corrected_yes": 20,
+      "automatic_review": 3074,
+      "corrected_review": 3074,
+      "corrected_yes_pct": 0.054941
+    },
+    {
+      "month": "2000-12",
+      "total_permits": 36482,
+      "automatic_yes": 23,
+      "corrected_yes": 24,
+      "automatic_review": 3066,
+      "corrected_review": 3066,
+      "corrected_yes_pct": 0.065786
+    }
+  ],
+  "counties": [
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "total_permits": 503,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1,
+      "corrected_review": 1,
+      "corrected_yes_pct": 0.0,
+      "quarters": {
+        "Q1": {
+          "total_permits": 135,
+          "automatic_yes": 0,
+          "corrected_yes": 0,
+          "automatic_review": 0,
+          "corrected_review": 0,
+          "corrected_yes_pct": 0.0
+        },
+        "Q2": {
+          "total_permits": 141,
+          "automatic_yes": 0,
+          "corrected_yes": 0,
+          "automatic_review": 0,
+          "corrected_review": 0,
+          "corrected_yes_pct": 0.0
+        },
+        "Q3": {
+          "total_permits": 109,
+          "automatic_yes": 0,
+          "corrected_yes": 0,
+          "automatic_review": 0,
+          "corrected_review": 0,
+          "corrected_yes_pct": 0.0
+        },
+        "Q4": {
+          "total_permits": 118,
+          "automatic_yes": 0,
+          "corrected_yes": 0,
+          "automatic_review": 1,
+          "corrected_review": 1,
+          "corrected_yes_pct": 0.0
+        }
+      },
+      "wording": {}
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "total_permits": 56182,
+      "automatic_yes": 16,
+      "corrected_yes": 16,
+      "automatic_review": 19,
+      "corrected_review": 19,
+      "corrected_yes_pct": 0.028479,
+      "quarters": {
+        "Q1": {
+          "total_permits": 43236,
+          "automatic_yes": 11,
+          "corrected_yes": 11,
+          "automatic_review": 10,
+          "corrected_review": 10,
+          "corrected_yes_pct": 0.025442
+        },
+        "Q2": {
+          "total_permits": 5486,
+          "automatic_yes": 1,
+          "corrected_yes": 1,
+          "automatic_review": 4,
+          "corrected_review": 4,
+          "corrected_yes_pct": 0.018228
+        },
+        "Q3": {
+          "total_permits": 4456,
+          "automatic_yes": 4,
+          "corrected_yes": 4,
+          "automatic_review": 1,
+          "corrected_review": 1,
+          "corrected_yes_pct": 0.089767
+        },
+        "Q4": {
+          "total_permits": 3004,
+          "automatic_yes": 0,
+          "corrected_yes": 0,
+          "automatic_review": 4,
+          "corrected_review": 4,
+          "corrected_yes_pct": 0.0
+        }
+      },
+      "wording": {
+        "Second residence / SFD": 13,
+        "Mobile or manufactured home": 4,
+        "Second dwelling / D.U.": 2,
+        "ADU / accessory dwelling": 1
+      }
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "total_permits": 210817,
+      "automatic_yes": 16,
+      "corrected_yes": 17,
+      "automatic_review": 563,
+      "corrected_review": 563,
+      "corrected_yes_pct": 0.008064,
+      "quarters": {
+        "Q1": {
+          "total_permits": 55051,
+          "automatic_yes": 6,
+          "corrected_yes": 6,
+          "automatic_review": 93,
+          "corrected_review": 93,
+          "corrected_yes_pct": 0.010899
+        },
+        "Q2": {
+          "total_permits": 53567,
+          "automatic_yes": 5,
+          "corrected_yes": 5,
+          "automatic_review": 73,
+          "corrected_review": 73,
+          "corrected_yes_pct": 0.009334
+        },
+        "Q3": {
+          "total_permits": 51862,
+          "automatic_yes": 2,
+          "corrected_yes": 3,
+          "automatic_review": 139,
+          "corrected_review": 139,
+          "corrected_yes_pct": 0.005785
+        },
+        "Q4": {
+          "total_permits": 50337,
+          "automatic_yes": 3,
+          "corrected_yes": 3,
+          "automatic_review": 258,
+          "corrected_review": 258,
+          "corrected_yes_pct": 0.00596
+        }
+      },
+      "wording": {
+        "Second dwelling / D.U.": 7,
+        "Second unit": 6,
+        "Granny house or flat": 2,
+        "Mobile or manufactured home": 1
+      }
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "total_permits": 106820,
+      "automatic_yes": 9,
+      "corrected_yes": 10,
+      "automatic_review": 20070,
+      "corrected_review": 20070,
+      "corrected_yes_pct": 0.009362,
+      "quarters": {
+        "Q1": {
+          "total_permits": 24334,
+          "automatic_yes": 2,
+          "corrected_yes": 2,
+          "automatic_review": 4287,
+          "corrected_review": 4287,
+          "corrected_yes_pct": 0.008219
+        },
+        "Q2": {
+          "total_permits": 26586,
+          "automatic_yes": 1,
+          "corrected_yes": 1,
+          "automatic_review": 4793,
+          "corrected_review": 4793,
+          "corrected_yes_pct": 0.003761
+        },
+        "Q3": {
+          "total_permits": 28773,
+          "automatic_yes": 2,
+          "corrected_yes": 2,
+          "automatic_review": 5659,
+          "corrected_review": 5659,
+          "corrected_yes_pct": 0.006951
+        },
+        "Q4": {
+          "total_permits": 27127,
+          "automatic_yes": 4,
+          "corrected_yes": 5,
+          "automatic_review": 5331,
+          "corrected_review": 5331,
+          "corrected_yes_pct": 0.018432
+        }
+      },
+      "wording": {
+        "Second unit": 6,
+        "Second residence / SFD": 2,
+        "Second dwelling / D.U.": 1,
+        "Guest house, quarters or casita": 1
+      }
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "total_permits": 34011,
+      "automatic_yes": 27,
+      "corrected_yes": 27,
+      "automatic_review": 1237,
+      "corrected_review": 1237,
+      "corrected_yes_pct": 0.079386,
+      "quarters": {
+        "Q1": {
+          "total_permits": 7613,
+          "automatic_yes": 9,
+          "corrected_yes": 9,
+          "automatic_review": 73,
+          "corrected_review": 73,
+          "corrected_yes_pct": 0.118219
+        },
+        "Q2": {
+          "total_permits": 8124,
+          "automatic_yes": 4,
+          "corrected_yes": 4,
+          "automatic_review": 252,
+          "corrected_review": 252,
+          "corrected_yes_pct": 0.049237
+        },
+        "Q3": {
+          "total_permits": 7728,
+          "automatic_yes": 5,
+          "corrected_yes": 5,
+          "automatic_review": 482,
+          "corrected_review": 482,
+          "corrected_yes_pct": 0.0647
+        },
+        "Q4": {
+          "total_permits": 10546,
+          "automatic_yes": 9,
+          "corrected_yes": 9,
+          "automatic_review": 430,
+          "corrected_review": 430,
+          "corrected_yes_pct": 0.08534
+        }
+      },
+      "wording": {
+        "Second unit": 27,
+        "Mobile or manufactured home": 13
+      }
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "total_permits": 38425,
+      "automatic_yes": 8,
+      "corrected_yes": 12,
+      "automatic_review": 2418,
+      "corrected_review": 2418,
+      "corrected_yes_pct": 0.03123,
+      "quarters": {
+        "Q1": {
+          "total_permits": 7911,
+          "automatic_yes": 2,
+          "corrected_yes": 2,
+          "automatic_review": 356,
+          "corrected_review": 356,
+          "corrected_yes_pct": 0.025281
+        },
+        "Q2": {
+          "total_permits": 9840,
+          "automatic_yes": 2,
+          "corrected_yes": 5,
+          "automatic_review": 643,
+          "corrected_review": 643,
+          "corrected_yes_pct": 0.050813
+        },
+        "Q3": {
+          "total_permits": 11129,
+          "automatic_yes": 3,
+          "corrected_yes": 4,
+          "automatic_review": 671,
+          "corrected_review": 671,
+          "corrected_yes_pct": 0.035942
+        },
+        "Q4": {
+          "total_permits": 9545,
+          "automatic_yes": 1,
+          "corrected_yes": 1,
+          "automatic_review": 748,
+          "corrected_review": 748,
+          "corrected_yes_pct": 0.010477
+        }
+      },
+      "wording": {
+        "Second residence / SFD": 5,
+        "Second dwelling / D.U.": 3,
+        "Second unit": 3,
+        "Mobile or manufactured home": 2,
+        "Granny house or flat": 1
+      }
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "total_permits": 19818,
+      "automatic_yes": 136,
+      "corrected_yes": 137,
+      "automatic_review": 394,
+      "corrected_review": 394,
+      "corrected_yes_pct": 0.691291,
+      "quarters": {
+        "Q1": {
+          "total_permits": 4545,
+          "automatic_yes": 42,
+          "corrected_yes": 43,
+          "automatic_review": 46,
+          "corrected_review": 46,
+          "corrected_yes_pct": 0.946095
+        },
+        "Q2": {
+          "total_permits": 4982,
+          "automatic_yes": 30,
+          "corrected_yes": 30,
+          "automatic_review": 26,
+          "corrected_review": 26,
+          "corrected_yes_pct": 0.602168
+        },
+        "Q3": {
+          "total_permits": 5438,
+          "automatic_yes": 31,
+          "corrected_yes": 31,
+          "automatic_review": 134,
+          "corrected_review": 134,
+          "corrected_yes_pct": 0.570063
+        },
+        "Q4": {
+          "total_permits": 4853,
+          "automatic_yes": 33,
+          "corrected_yes": 33,
+          "automatic_review": 188,
+          "corrected_review": 188,
+          "corrected_yes_pct": 0.679992
+        }
+      },
+      "wording": {
+        "Second dwelling / D.U.": 129,
+        "Guest house, quarters or casita": 5,
+        "Mobile or manufactured home": 5,
+        "Accessory apartment": 4,
+        "Granny house or flat": 3,
+        "Second residence / SFD": 1
+      }
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "total_permits": 4437,
+      "automatic_yes": 22,
+      "corrected_yes": 22,
+      "automatic_review": 56,
+      "corrected_review": 56,
+      "corrected_yes_pct": 0.495831,
+      "quarters": {
+        "Q1": {
+          "total_permits": 1164,
+          "automatic_yes": 6,
+          "corrected_yes": 6,
+          "automatic_review": 16,
+          "corrected_review": 16,
+          "corrected_yes_pct": 0.515464
+        },
+        "Q2": {
+          "total_permits": 1266,
+          "automatic_yes": 6,
+          "corrected_yes": 6,
+          "automatic_review": 15,
+          "corrected_review": 15,
+          "corrected_yes_pct": 0.473934
+        },
+        "Q3": {
+          "total_permits": 1042,
+          "automatic_yes": 4,
+          "corrected_yes": 4,
+          "automatic_review": 8,
+          "corrected_review": 8,
+          "corrected_yes_pct": 0.383877
+        },
+        "Q4": {
+          "total_permits": 965,
+          "automatic_yes": 6,
+          "corrected_yes": 6,
+          "automatic_review": 17,
+          "corrected_review": 17,
+          "corrected_yes_pct": 0.621762
+        }
+      },
+      "wording": {
+        "Second dwelling / D.U.": 21,
+        "Mobile or manufactured home": 6,
+        "Guest house, quarters or casita": 2,
+        "Second unit": 1,
+        "Second residence / SFD": 1
+      }
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "total_permits": 9490,
+      "automatic_yes": 4,
+      "corrected_yes": 4,
+      "automatic_review": 26,
+      "corrected_review": 26,
+      "corrected_yes_pct": 0.04215,
+      "quarters": {
+        "Q1": {
+          "total_permits": 2119,
+          "automatic_yes": 0,
+          "corrected_yes": 0,
+          "automatic_review": 3,
+          "corrected_review": 3,
+          "corrected_yes_pct": 0.0
+        },
+        "Q2": {
+          "total_permits": 2199,
+          "automatic_yes": 2,
+          "corrected_yes": 2,
+          "automatic_review": 3,
+          "corrected_review": 3,
+          "corrected_yes_pct": 0.09095
+        },
+        "Q3": {
+          "total_permits": 2634,
+          "automatic_yes": 1,
+          "corrected_yes": 1,
+          "automatic_review": 18,
+          "corrected_review": 18,
+          "corrected_yes_pct": 0.037965
+        },
+        "Q4": {
+          "total_permits": 2538,
+          "automatic_yes": 1,
+          "corrected_yes": 1,
+          "automatic_review": 2,
+          "corrected_review": 2,
+          "corrected_yes_pct": 0.039401
+        }
+      },
+      "wording": {
+        "Second dwelling / D.U.": 2,
+        "Granny house or flat": 1,
+        "Guest house, quarters or casita": 1,
+        "Second unit": 1
+      }
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "total_permits": 19941,
+      "automatic_yes": 16,
+      "corrected_yes": 16,
+      "automatic_review": 11953,
+      "corrected_review": 11953,
+      "corrected_yes_pct": 0.080237,
+      "quarters": {
+        "Q1": {
+          "total_permits": 5992,
+          "automatic_yes": 3,
+          "corrected_yes": 3,
+          "automatic_review": 3703,
+          "corrected_review": 3703,
+          "corrected_yes_pct": 0.050067
+        },
+        "Q2": {
+          "total_permits": 5745,
+          "automatic_yes": 3,
+          "corrected_yes": 3,
+          "automatic_review": 2647,
+          "corrected_review": 2647,
+          "corrected_yes_pct": 0.052219
+        },
+        "Q3": {
+          "total_permits": 4385,
+          "automatic_yes": 5,
+          "corrected_yes": 5,
+          "automatic_review": 2718,
+          "corrected_review": 2718,
+          "corrected_yes_pct": 0.114025
+        },
+        "Q4": {
+          "total_permits": 3819,
+          "automatic_yes": 5,
+          "corrected_yes": 5,
+          "automatic_review": 2885,
+          "corrected_review": 2885,
+          "corrected_yes_pct": 0.130924
+        }
+      },
+      "wording": {
+        "Second dwelling / D.U.": 16
+      }
+    }
+  ],
+  "county_months": [
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-01",
+      "total_permits": 42,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-02",
+      "total_permits": 41,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-03",
+      "total_permits": 52,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-04",
+      "total_permits": 48,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-05",
+      "total_permits": 48,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-06",
+      "total_permits": 45,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-07",
+      "total_permits": 35,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-08",
+      "total_permits": 45,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-09",
+      "total_permits": 29,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-10",
+      "total_permits": 51,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-11",
+      "total_permits": 33,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1,
+      "corrected_review": 1,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06025",
+      "county": "Imperial",
+      "month": "2000-12",
+      "total_permits": 34,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-01",
+      "total_permits": 41582,
+      "automatic_yes": 11,
+      "corrected_yes": 11,
+      "automatic_review": 7,
+      "corrected_review": 7,
+      "corrected_yes_pct": 0.026454
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-02",
+      "total_permits": 660,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 3,
+      "corrected_review": 3,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-03",
+      "total_permits": 994,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-04",
+      "total_permits": 2509,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 2,
+      "corrected_review": 2,
+      "corrected_yes_pct": 0.039857
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-05",
+      "total_permits": 1743,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 2,
+      "corrected_review": 2,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-06",
+      "total_permits": 1234,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-07",
+      "total_permits": 966,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.10352
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-08",
+      "total_permits": 1366,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.146413
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-09",
+      "total_permits": 2124,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 1,
+      "corrected_review": 1,
+      "corrected_yes_pct": 0.047081
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-10",
+      "total_permits": 956,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 3,
+      "corrected_review": 3,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-11",
+      "total_permits": 1030,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06029",
+      "county": "Kern",
+      "month": "2000-12",
+      "total_permits": 1018,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1,
+      "corrected_review": 1,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-01",
+      "total_permits": 17415,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 39,
+      "corrected_review": 39,
+      "corrected_yes_pct": 0.005742
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-02",
+      "total_permits": 17898,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 34,
+      "corrected_review": 34,
+      "corrected_yes_pct": 0.005587
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-03",
+      "total_permits": 19738,
+      "automatic_yes": 4,
+      "corrected_yes": 4,
+      "automatic_review": 20,
+      "corrected_review": 20,
+      "corrected_yes_pct": 0.020265
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-04",
+      "total_permits": 17535,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 20,
+      "corrected_review": 20,
+      "corrected_yes_pct": 0.017109
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-05",
+      "total_permits": 18140,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 28,
+      "corrected_review": 28,
+      "corrected_yes_pct": 0.005513
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-06",
+      "total_permits": 17892,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 25,
+      "corrected_review": 25,
+      "corrected_yes_pct": 0.005589
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-07",
+      "total_permits": 15900,
+      "automatic_yes": 1,
+      "corrected_yes": 2,
+      "automatic_review": 25,
+      "corrected_review": 25,
+      "corrected_yes_pct": 0.012579
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-08",
+      "total_permits": 19017,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 42,
+      "corrected_review": 42,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-09",
+      "total_permits": 16945,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 72,
+      "corrected_review": 72,
+      "corrected_yes_pct": 0.005901
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-10",
+      "total_permits": 17806,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 82,
+      "corrected_review": 82,
+      "corrected_yes_pct": 0.005616
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-11",
+      "total_permits": 16213,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 79,
+      "corrected_review": 79,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06037",
+      "county": "Los Angeles",
+      "month": "2000-12",
+      "total_permits": 16318,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 97,
+      "corrected_review": 97,
+      "corrected_yes_pct": 0.012256
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-01",
+      "total_permits": 7867,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1446,
+      "corrected_review": 1446,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-02",
+      "total_permits": 7622,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 1347,
+      "corrected_review": 1347,
+      "corrected_yes_pct": 0.02624
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-03",
+      "total_permits": 8845,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1494,
+      "corrected_review": 1494,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-04",
+      "total_permits": 7666,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 1353,
+      "corrected_review": 1353,
+      "corrected_yes_pct": 0.013045
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-05",
+      "total_permits": 9162,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1620,
+      "corrected_review": 1620,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-06",
+      "total_permits": 9758,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1820,
+      "corrected_review": 1820,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-07",
+      "total_permits": 9439,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1855,
+      "corrected_review": 1855,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-08",
+      "total_permits": 10315,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 1925,
+      "corrected_review": 1925,
+      "corrected_yes_pct": 0.009695
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-09",
+      "total_permits": 9019,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 1879,
+      "corrected_review": 1879,
+      "corrected_yes_pct": 0.011088
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-10",
+      "total_permits": 9871,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 2174,
+      "corrected_review": 2174,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-11",
+      "total_permits": 9259,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1655,
+      "corrected_review": 1655,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06059",
+      "county": "Orange",
+      "month": "2000-12",
+      "total_permits": 7997,
+      "automatic_yes": 4,
+      "corrected_yes": 5,
+      "automatic_review": 1502,
+      "corrected_review": 1502,
+      "corrected_yes_pct": 0.062523
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-01",
+      "total_permits": 2759,
+      "automatic_yes": 5,
+      "corrected_yes": 5,
+      "automatic_review": 20,
+      "corrected_review": 20,
+      "corrected_yes_pct": 0.181225
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-02",
+      "total_permits": 2297,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 25,
+      "corrected_review": 25,
+      "corrected_yes_pct": 0.043535
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-03",
+      "total_permits": 2557,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 28,
+      "corrected_review": 28,
+      "corrected_yes_pct": 0.117325
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-04",
+      "total_permits": 2856,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 49,
+      "corrected_review": 49,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-05",
+      "total_permits": 2897,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 85,
+      "corrected_review": 85,
+      "corrected_yes_pct": 0.103555
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-06",
+      "total_permits": 2371,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 118,
+      "corrected_review": 118,
+      "corrected_yes_pct": 0.042176
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-07",
+      "total_permits": 2597,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 214,
+      "corrected_review": 214,
+      "corrected_yes_pct": 0.115518
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-08",
+      "total_permits": 2812,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 124,
+      "corrected_review": 124,
+      "corrected_yes_pct": 0.071124
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-09",
+      "total_permits": 2319,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 144,
+      "corrected_review": 144,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-10",
+      "total_permits": 3677,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 185,
+      "corrected_review": 185,
+      "corrected_yes_pct": 0.054392
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-11",
+      "total_permits": 2823,
+      "automatic_yes": 4,
+      "corrected_yes": 4,
+      "automatic_review": 126,
+      "corrected_review": 126,
+      "corrected_yes_pct": 0.141693
+    },
+    {
+      "fips": "06065",
+      "county": "Riverside",
+      "month": "2000-12",
+      "total_permits": 4046,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 119,
+      "corrected_review": 119,
+      "corrected_yes_pct": 0.074147
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-01",
+      "total_permits": 2598,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 139,
+      "corrected_review": 139,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-02",
+      "total_permits": 2481,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 112,
+      "corrected_review": 112,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-03",
+      "total_permits": 2832,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 105,
+      "corrected_review": 105,
+      "corrected_yes_pct": 0.070621
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-04",
+      "total_permits": 2954,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 178,
+      "corrected_review": 178,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-05",
+      "total_permits": 3343,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 215,
+      "corrected_review": 215,
+      "corrected_yes_pct": 0.059827
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-06",
+      "total_permits": 3543,
+      "automatic_yes": 0,
+      "corrected_yes": 3,
+      "automatic_review": 250,
+      "corrected_review": 250,
+      "corrected_yes_pct": 0.084674
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-07",
+      "total_permits": 3240,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 200,
+      "corrected_review": 200,
+      "corrected_yes_pct": 0.092593
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-08",
+      "total_permits": 4341,
+      "automatic_yes": 0,
+      "corrected_yes": 1,
+      "automatic_review": 254,
+      "corrected_review": 254,
+      "corrected_yes_pct": 0.023036
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-09",
+      "total_permits": 3548,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 217,
+      "corrected_review": 217,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-10",
+      "total_permits": 3270,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 214,
+      "corrected_review": 214,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-11",
+      "total_permits": 3081,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 268,
+      "corrected_review": 268,
+      "corrected_yes_pct": 0.032457
+    },
+    {
+      "fips": "06071",
+      "county": "San Bernardino",
+      "month": "2000-12",
+      "total_permits": 3194,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 266,
+      "corrected_review": 266,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-01",
+      "total_permits": 1620,
+      "automatic_yes": 13,
+      "corrected_yes": 13,
+      "automatic_review": 27,
+      "corrected_review": 27,
+      "corrected_yes_pct": 0.802469
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-02",
+      "total_permits": 1434,
+      "automatic_yes": 12,
+      "corrected_yes": 13,
+      "automatic_review": 13,
+      "corrected_review": 13,
+      "corrected_yes_pct": 0.906555
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-03",
+      "total_permits": 1491,
+      "automatic_yes": 17,
+      "corrected_yes": 17,
+      "automatic_review": 6,
+      "corrected_review": 6,
+      "corrected_yes_pct": 1.140174
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-04",
+      "total_permits": 1412,
+      "automatic_yes": 12,
+      "corrected_yes": 12,
+      "automatic_review": 11,
+      "corrected_review": 11,
+      "corrected_yes_pct": 0.849858
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-05",
+      "total_permits": 1796,
+      "automatic_yes": 6,
+      "corrected_yes": 6,
+      "automatic_review": 8,
+      "corrected_review": 8,
+      "corrected_yes_pct": 0.334076
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-06",
+      "total_permits": 1774,
+      "automatic_yes": 12,
+      "corrected_yes": 12,
+      "automatic_review": 7,
+      "corrected_review": 7,
+      "corrected_yes_pct": 0.676437
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-07",
+      "total_permits": 1929,
+      "automatic_yes": 11,
+      "corrected_yes": 11,
+      "automatic_review": 8,
+      "corrected_review": 8,
+      "corrected_yes_pct": 0.570244
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-08",
+      "total_permits": 1970,
+      "automatic_yes": 13,
+      "corrected_yes": 13,
+      "automatic_review": 80,
+      "corrected_review": 80,
+      "corrected_yes_pct": 0.659898
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-09",
+      "total_permits": 1539,
+      "automatic_yes": 7,
+      "corrected_yes": 7,
+      "automatic_review": 46,
+      "corrected_review": 46,
+      "corrected_yes_pct": 0.454841
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-10",
+      "total_permits": 1795,
+      "automatic_yes": 13,
+      "corrected_yes": 13,
+      "automatic_review": 85,
+      "corrected_review": 85,
+      "corrected_yes_pct": 0.724234
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-11",
+      "total_permits": 1587,
+      "automatic_yes": 10,
+      "corrected_yes": 10,
+      "automatic_review": 49,
+      "corrected_review": 49,
+      "corrected_yes_pct": 0.63012
+    },
+    {
+      "fips": "06073",
+      "county": "San Diego",
+      "month": "2000-12",
+      "total_permits": 1471,
+      "automatic_yes": 10,
+      "corrected_yes": 10,
+      "automatic_review": 54,
+      "corrected_review": 54,
+      "corrected_yes_pct": 0.67981
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-01",
+      "total_permits": 414,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 4,
+      "corrected_review": 4,
+      "corrected_yes_pct": 0.241546
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-02",
+      "total_permits": 348,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 4,
+      "corrected_review": 4,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-03",
+      "total_permits": 402,
+      "automatic_yes": 5,
+      "corrected_yes": 5,
+      "automatic_review": 8,
+      "corrected_review": 8,
+      "corrected_yes_pct": 1.243781
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-04",
+      "total_permits": 477,
+      "automatic_yes": 4,
+      "corrected_yes": 4,
+      "automatic_review": 5,
+      "corrected_review": 5,
+      "corrected_yes_pct": 0.838574
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-05",
+      "total_permits": 431,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 4,
+      "corrected_review": 4,
+      "corrected_yes_pct": 0.232019
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-06",
+      "total_permits": 358,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 6,
+      "corrected_review": 6,
+      "corrected_yes_pct": 0.27933
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-07",
+      "total_permits": 363,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 3,
+      "corrected_review": 3,
+      "corrected_yes_pct": 0.826446
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-08",
+      "total_permits": 378,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 3,
+      "corrected_review": 3,
+      "corrected_yes_pct": 0.26455
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-09",
+      "total_permits": 301,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 2,
+      "corrected_review": 2,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-10",
+      "total_permits": 340,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 8,
+      "corrected_review": 8,
+      "corrected_yes_pct": 0.588235
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-11",
+      "total_permits": 332,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 3,
+      "corrected_review": 3,
+      "corrected_yes_pct": 0.903614
+    },
+    {
+      "fips": "06079",
+      "county": "San Luis Obispo",
+      "month": "2000-12",
+      "total_permits": 293,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 6,
+      "corrected_review": 6,
+      "corrected_yes_pct": 0.341297
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-01",
+      "total_permits": 621,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-02",
+      "total_permits": 710,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 3,
+      "corrected_review": 3,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-03",
+      "total_permits": 788,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-04",
+      "total_permits": 670,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.149254
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-05",
+      "total_permits": 763,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 1,
+      "corrected_review": 1,
+      "corrected_yes_pct": 0.131062
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-06",
+      "total_permits": 766,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 2,
+      "corrected_review": 2,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-07",
+      "total_permits": 727,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 6,
+      "corrected_review": 6,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-08",
+      "total_permits": 991,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 10,
+      "corrected_review": 10,
+      "corrected_yes_pct": 0.100908
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-09",
+      "total_permits": 916,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 2,
+      "corrected_review": 2,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-10",
+      "total_permits": 916,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 2,
+      "corrected_review": 2,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-11",
+      "total_permits": 794,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.125945
+    },
+    {
+      "fips": "06083",
+      "county": "Santa Barbara",
+      "month": "2000-12",
+      "total_permits": 828,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 0,
+      "corrected_review": 0,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-01",
+      "total_permits": 1909,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 1175,
+      "corrected_review": 1175,
+      "corrected_yes_pct": 0.104767
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-02",
+      "total_permits": 2102,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 1407,
+      "corrected_review": 1407,
+      "corrected_yes_pct": 0.047574
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-03",
+      "total_permits": 1981,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 1121,
+      "corrected_review": 1121,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-04",
+      "total_permits": 1959,
+      "automatic_yes": 2,
+      "corrected_yes": 2,
+      "automatic_review": 1066,
+      "corrected_review": 1066,
+      "corrected_yes_pct": 0.102093
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-05",
+      "total_permits": 2012,
+      "automatic_yes": 0,
+      "corrected_yes": 0,
+      "automatic_review": 922,
+      "corrected_review": 922,
+      "corrected_yes_pct": 0.0
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-06",
+      "total_permits": 1774,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 659,
+      "corrected_review": 659,
+      "corrected_yes_pct": 0.05637
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-07",
+      "total_permits": 1783,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 978,
+      "corrected_review": 978,
+      "corrected_yes_pct": 0.056085
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-08",
+      "total_permits": 1413,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 813,
+      "corrected_review": 813,
+      "corrected_yes_pct": 0.070771
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-09",
+      "total_permits": 1189,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 927,
+      "corrected_review": 927,
+      "corrected_yes_pct": 0.252313
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-10",
+      "total_permits": 1285,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 971,
+      "corrected_review": 971,
+      "corrected_yes_pct": 0.077821
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-11",
+      "total_permits": 1251,
+      "automatic_yes": 1,
+      "corrected_yes": 1,
+      "automatic_review": 893,
+      "corrected_review": 893,
+      "corrected_yes_pct": 0.079936
+    },
+    {
+      "fips": "06111",
+      "county": "Ventura",
+      "month": "2000-12",
+      "total_permits": 1283,
+      "automatic_yes": 3,
+      "corrected_yes": 3,
+      "automatic_review": 1021,
+      "corrected_review": 1021,
+      "corrected_yes_pct": 0.233827
+    }
+  ],
+  "wording": {
+    "Second dwelling / D.U.": 181,
+    "Second unit": 44,
+    "Mobile or manufactured home": 31,
+    "Second residence / SFD": 22,
+    "Guest house, quarters or casita": 9,
+    "Granny house or flat": 7,
+    "Accessory apartment": 4,
+    "ADU / accessory dwelling": 1
+  }
+}

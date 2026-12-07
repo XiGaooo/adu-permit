@@ -9,7 +9,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Patch
-from matplotlib.ticker import MaxNLocator
+from matplotlib.ticker import MaxNLocator, PercentFormatter
 
 
 ROOT = Path(__file__).resolve().parent
@@ -161,6 +161,55 @@ def historical_release_figure(release, path):
     plt.close(fig)
 
 
+def regional_monthly_figure(region, path):
+    monthly = region["monthly"]
+    dates = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+    positions = np.arange(len(dates))
+    counts = [month["corrected_yes"] for month in monthly]
+    shares = [month["corrected_yes_pct"] for month in monthly]
+    fig, (number, share) = plt.subplots(ncols=2, figsize=(11.3, 3.9))
+    fig.subplots_adjust(left=0.084, right=0.973, bottom=0.175, top=0.69, wspace=0.27)
+    heading(fig, "ADU-related permits by month",
+            "Southern California in 2000 · Text-review corrections applied · Share uses all permits each month")
+    for ax, values, label in ((number, counts, "Permit records"), (share, shares, "Share of all permits")):
+        colors = [YES if value == max(values) else "#91b9ae" for value in values]
+        ax.bar(positions, values, color=colors, width=0.72)
+        ax.set_ylim(0, max(values) * 1.18)
+        ax.set_xticks(positions, dates, fontsize=8)
+        ax.set_title(label, loc="left", fontsize=12, pad=9, fontweight="bold")
+        ax.spines[:].set_visible(False)
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", color=GRID, linewidth=0.8)
+        ax.tick_params(length=0)
+    number.yaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
+    share.yaxis.set_major_formatter(PercentFormatter(xmax=100, decimals=2))
+    fig.savefig(path, dpi=175)
+    plt.close(fig)
+
+
+def regional_county_figure(region, path):
+    counties = sorted(region["counties"], key=lambda row: row["corrected_yes"], reverse=True)
+    names = [f"{row['county']} ({row['total_permits']:,})" for row in counties]
+    positions = np.arange(len(counties))
+    fig, (number, share) = plt.subplots(ncols=2, figsize=(11.3, 4.9))
+    fig.subplots_adjust(left=0.245, right=0.955, bottom=0.12, top=0.72, wspace=0.18)
+    heading(fig, "County counts and shares in 2000",
+            "Text-review corrections applied · Parentheses show each county's total permits")
+    for ax, field, label in ((number, "corrected_yes", "ADU-related records"),
+                             (share, "corrected_yes_pct", "Share of all permits")):
+        values = [row[field] for row in counties]
+        ax.barh(positions, values, color=[YES, *["#91b9ae"] * (len(values) - 1)], height=0.58)
+        ax.set_xlim(0, max(values) * 1.19)
+        ax.set_title(label, loc="left", fontsize=12, pad=9, fontweight="bold")
+        ax.set_yticks(positions, names if ax is number else [])
+        ax.invert_yaxis()
+        style_axis(ax)
+    share.xaxis.set_major_locator(MaxNLocator(nbins=4))
+    share.xaxis.set_major_formatter(PercentFormatter(xmax=100, decimals=2))
+    fig.savefig(path, dpi=175)
+    plt.close(fig)
+
+
 def main():
     data = json.loads((ROOT / "benchmark_results.json").read_text(encoding="utf-8"))
     output = ROOT / "figures"
@@ -186,6 +235,11 @@ def main():
     if "southern_california_2000" in data:
         historical_figure(data["southern_california_2000"], output / "socal-2000-spot-checks.png")
     historical_release_figure(data["version_1_6"], output / "socal-2000-v16.png")
+    region_path = ROOT / "regional_results.json"
+    if region_path.exists():
+        region = json.loads(region_path.read_text(encoding="utf-8"))
+        regional_monthly_figure(region, output / "socal-2000-monthly.png")
+        regional_county_figure(region, output / "socal-2000-counties.png")
 
 
 if __name__ == "__main__":
